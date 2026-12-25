@@ -1,10 +1,10 @@
 //! 发布工具，两个子命令各管一件事：
-//!   build-core  从 src/ 编译分发二进制 dist\core.exe（Rust crate）
-//!   src-zip     把 src/ 打包成 AES-256 加密的 dist\src
+//!   build-core  从 src/ 编译分发二进制，按平台落到 plugin/windows/core.exe 或 plugin/macos/core
+//!   src-zip     把 src/ 打包成 AES-256 加密的源码档（放在仓库根的 src.zip）
 //!
 //! 用法（在仓库根）：
 //!   cargo run --release --manifest-path tools/Cargo.toml -- build-core
-//!   cargo run --release --manifest-path tools/Cargo.toml -- src-zip --src src --out dist/src
+//!   cargo run --release --manifest-path tools/Cargo.toml -- src-zip --src src --out src.zip
 
 mod build_core;
 mod src_zip;

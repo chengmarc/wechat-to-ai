@@ -1,17 +1,15 @@
 .claude/
 .codex/
+.DS_Store
 
 *.egg-info/
 __pycache__/
 .pytest_cache/
 
-# 源码不入库（加密后随 dist/src 分发）
+# 源码明文不入库：src/ 只在本机；加密档 src.zip（仓库根，入库但不随插件分发）才入库
 src/
 
 # 构建中间产物不入库
 tools/target/
-
-# 分发物全部入库，随插件一起分发
-!dist/
 
 /promo/out/

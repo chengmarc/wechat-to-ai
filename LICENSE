@@ -18,9 +18,10 @@ source-available. Where a machine-readable license identifier is required, use
 
 1.1  "Software" means the wechat-to-ai project, comprising the skill
      definitions, documentation, plugin manifests, marketplace manifests,
-     the compiled binary artifacts, and the Protected Source Archive
-     distributed in this repository, together with any updates supplied by
-     the Licensor.
+     and the compiled binary artifacts distributed in this repository,
+     together with any updates supplied by the Licensor. The Protected
+     Source Archive (Section 1.6) is published in the repository but is not
+     part of the Software and is not distributed with it.
 
 1.2  "Licensor" means Zhongmang (Marc) Cheng, the copyright holder.
 
@@ -36,8 +37,10 @@ source-available. Where a machine-readable license identifier is required, use
      third party.
 
 1.6  "Protected Source Archive" means any encrypted archive of the Software's
-     source code distributed with the Software (for example, dist/src),
-     together with the password or other measure protecting it.
+     source code that the Licensor publishes in the project repository (for
+     example, src.zip), together with the password or other measure
+     protecting it. It is made available in the repository but is not part
+     of, and is not distributed with, the Software.
 
 --------------------------------------------------------------------------
 2. GRANT OF LICENSE
@@ -73,7 +76,7 @@ source-available. Where a machine-readable license identifier is required, use
 
 3.2  Any redistribution permitted by Section 2.1(b) must comprise the
      complete, unmodified Software, and must not add to, remove from, or
-     alter any component (including the Protected Source Archive).
+     alter any component.
 
 3.3  This License must not be replaced with, or represented as, the MIT
      License, and the Software must not be described or catalogued as "MIT",

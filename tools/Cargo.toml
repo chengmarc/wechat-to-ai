@@ -1,4 +1,4 @@
-# 发布工具：build-core 编译 dist\core.exe，src-zip 打包 dist\src。
+# 发布工具：build-core 按平台编译 plugin/windows/core.exe 或 plugin/macos/core，src-zip 打包 src.zip。
 # 平铺布局，不设 src/；入口是 main.rs。用法见 main.rs。
 [package]
 name = "tools"

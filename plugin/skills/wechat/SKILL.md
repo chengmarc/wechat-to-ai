@@ -6,7 +6,7 @@ description: 在本地查询、导出微信 4.1+ 聊天记录为 AI 可读文本
 # 微信聊天记录导出
 
 把微信 4.1+ 的聊天记录构建为本地可读数据库，再导出为 AI 可读文本。全程本机运行，数据不离机。
-所有功能都是插件自带二进制 `dist\core.exe` 的子命令；完整参数用 `<命令> --help` 查看。
+所有功能都是插件自带二进制 `windows\core.exe` 的子命令；完整参数用 `<命令> --help` 查看。
 
 > **所有命令都是 PowerShell。** 若第一条命令被权限提示拦住，**不要**改用 Bash 重写（`&` 与 `$env:`
 > 在 Bash 下不成立），而是告诉用户：「这个插件的命令要用 PowerShell 跑，请在权限提示里选『允许』
@@ -15,7 +15,7 @@ description: 在本地查询、导出微信 4.1+ 聊天记录为 AI 可读文本
 ## 1. 前置检查（每次会话第一步）
 
 ```powershell
-& "$env:CLAUDE_PLUGIN_ROOT\dist\core.exe" preflight
+& "$env:CLAUDE_PLUGIN_ROOT\windows\core.exe" preflight
 ```
 
 看末尾的 `NEXT_STEP=`：
@@ -38,7 +38,7 @@ description: 在本地查询、导出微信 4.1+ 聊天记录为 AI 可读文本
 然后**后台运行**（`run_in_background`），等完成通知：
 
 ```powershell
-& "$env:CLAUDE_PLUGIN_ROOT\dist\core.exe" setup
+& "$env:CLAUDE_PLUGIN_ROOT\windows\core.exe" setup
 ```
 
 | 最后一行 `SETUP_RESULT=` | 处理 |
@@ -73,8 +73,8 @@ description: 在本地查询、导出微信 4.1+ 聊天记录为 AI 可读文本
 `<关键词>` 取用户对此人 / 此群的称呼（匹配备注名或微信昵称的任一部分）：
 
 ```powershell
-& "$env:CLAUDE_PLUGIN_ROOT\dist\core.exe" export_private <关键词> [时间参数]    # A
-& "$env:CLAUDE_PLUGIN_ROOT\dist\core.exe" export_chatroom <关键词> [时间参数]   # B
+& "$env:CLAUDE_PLUGIN_ROOT\windows\core.exe" export_private <关键词> [时间参数]    # A
+& "$env:CLAUDE_PLUGIN_ROOT\windows\core.exe" export_chatroom <关键词> [时间参数]   # B
 ```
 
 导出命令自己把聊天内容写进文件，屏幕上只有进度和结果行。按最后一行 `EXPORT_RESULT=` 处理：
@@ -89,7 +89,7 @@ description: 在本地查询、导出微信 4.1+ 聊天记录为 AI 可读文本
 #### 先 `find`
 
 ```powershell
-& "$env:CLAUDE_PLUGIN_ROOT\dist\core.exe" find <关键词>
+& "$env:CLAUDE_PLUGIN_ROOT\windows\core.exe" find <关键词>
 ```
 
 同时搜联系人和群聊，分两段列出匹配及消息分布，段内 `[序号]` 即对应导出命令的 `--pick`。按末尾两行处理：
@@ -103,7 +103,7 @@ description: 在本地查询、导出微信 4.1+ 聊天记录为 AI 可读文本
 ### C. 联系人排名
 
 ```powershell
-& "$env:CLAUDE_PLUGIN_ROOT\dist\core.exe" export_contacts
+& "$env:CLAUDE_PLUGIN_ROOT\windows\core.exe" export_contacts
 ```
 
 `--threshold N`（最低消息数，默认 50）｜ `--include-chatrooms`（同时列出群聊）。
