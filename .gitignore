@@ -1,0 +1,18 @@
+.claude/
+.codex/
+.DS_Store
+
+*.egg-info/
+__pycache__/
+.pytest_cache/
+
+# 源码明文不入库：src/ 只在本机；加密档 source（仓库根，入库但不随插件分发）才入库
+src/
+
+# 构建中间产物不入库
+tools/target/
+
+/promo/out/
+
+# 解开 source 得到的明文 tar，不入库
+/source.tar

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 30" width="196" height="30" role="img" aria-label="macOS Apple Silicon">
+<title>macOS Apple Silicon</title>
+<clipPath id="r"><rect width="196" height="30" rx="8"/></clipPath>
+<g clip-path="url(#r)"><rect width="196" height="30" fill="url(#g1)"/><rect width="90" height="30" fill="#3d342b"/></g>
+<g transform="translate(11 7) scale(0.6666666666666666)"><path fill="#ffffff" d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></g>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+<text x="35" y="20.55" fill="#000" fill-opacity=".25" textLength="44" lengthAdjust="spacing">macOS</text><text x="35" y="19.55" fill="#ffffff" textLength="44" lengthAdjust="spacing">macOS</text>
+<text x="101" y="20.55" fill="#000" fill-opacity=".25" textLength="84" lengthAdjust="spacing">Apple Silicon</text><text x="101" y="19.55" fill="#ffffff" textLength="84" lengthAdjust="spacing">Apple Silicon</text>
+</g>
+<defs><linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="196" y2="0"><stop offset="0" stop-color="#8e98a3"/><stop offset="1" stop-color="#5b636b"/></linearGradient></defs>
+</svg>

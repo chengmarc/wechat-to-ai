@@ -1,0 +1,16 @@
+# 发布工具：build-core 按平台编译 plugin/windows/core.exe 或 plugin/macos/core，src-zip 打包源码档 source。
+# 平铺布局，不设 src/；入口是 main.rs。用法见 main.rs。
+[package]
+name = "tools"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "tools"
+path = "main.rs"
+
+[dependencies]
+rpassword = "7.5.4"
+tar = { version = "0.4", default-features = false }
+zip = { version = "8.6.0", default-features = false, features = ["aes-crypto", "deflate"] }
