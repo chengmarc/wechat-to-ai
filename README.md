@@ -2,13 +2,14 @@
 
   <img src="docs/app-icon.svg" width="180"><br>
 
-  <img src="docs/badge-windows.svg">
-  <img src="docs/badge-macos.svg">
-  <img src="docs/badge-claude.svg">
+  <img src="docs/badges/windows.svg">
+  <img src="docs/badges/macos.svg">
+  <img src="docs/badges/claude.svg">
 
   <h1>微信.skill - 让 AI 读懂你的微信</h1>
 
-  <img src="docs/demo.svg" width="720">
+  <img src="docs/screenshots/group-chat.png" width="720"><br><br>
+  <img src="docs/screenshots/export.png" width="720">
 
 </div>
 
@@ -160,3 +161,9 @@ Ontario governing law and forum (§12).
 
 8.4 By downloading, installing, executing, cloning, or forking this repository, you
 accept that licence in full.
+
+8.5 The crowds in the pictures are photos by PattayaPatrol
+([1](https://commons.wikimedia.org/wiki/File:DSC_6202_Audience_members_hold_up_smartphones_to_capture_a_live_event_screens_glowing_in_the_dim_venue.jpg),
+[2](https://commons.wikimedia.org/wiki/File:DSC_6225_Crowd_capturing_the_night_sky_with_smartphones_lights_and_bokeh_glowing_in_the_background.jpg)),
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), edited. The pictures
+made from them are under the same licence, not `LICENSE`.

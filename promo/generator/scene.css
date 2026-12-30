@@ -1,0 +1,46 @@
+/* The look shared by every page here: chat bubbles over a photo of a crowd holding up phones, and one change per picture,
+   a chat turning into one clean result. The photos keep their own colours; they're slightly blurred and darkened on the caption's side. They're
+   CC BY-SA 4.0 and credited at the end of README.md. Fonts: Windows first, then macOS. */
+:root { --sans: "Microsoft YaHei UI", "PingFang SC", "Segoe UI", sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; overflow: hidden; }
+body { position: relative; font-family: var(--sans); color: #fff; background: #07100b; }
+body.wide { width: 1280px; height: 640px; }
+.brand { color: #5ee68f; }
+
+.photo { position: absolute; inset: 0; overflow: hidden; }
+.photo::before, .photo::after { content: ""; position: absolute; inset: 0; }
+.photo::before { inset: -12px; filter: blur(4px); } /* Larger than the page, so the blur has no pale edge. */
+.photo.one::before { background: url(crowd-1.jpg) 50% 10% / cover; }
+.photo.one::after { background: linear-gradient(90deg, rgba(4, 12, 8, 0.66), rgba(4, 12, 8, 0.42) 34%, rgba(4, 12, 8, 0.06) 60%, transparent); }
+.photo.two::before { background: url(crowd-2.jpg) 50% 100% / cover; filter: blur(4px) brightness(1.55) contrast(0.95) saturate(1.1); }
+.photo.two::after { background: linear-gradient(90deg, rgba(4, 12, 8, 0.5), rgba(4, 12, 8, 0.34) 34%, rgba(4, 12, 8, 0.06) 60%, transparent); }
+
+/* The caption, left of the scene on the wide pages. */
+.caption { position: absolute; left: 64px; top: 0; bottom: 0; width: 460px; display: flex; flex-direction: column; justify-content: center; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55); }
+.app { display: flex; align-items: center; gap: 18px; font-size: 44px; font-weight: 700; }
+.app img { width: 88px; height: 88px; filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.5)); }
+h1 { margin: 40px 0 0; white-space: nowrap; font-size: 62px; line-height: 1.25; font-weight: 700; }
+.caption p { margin: 20px 0 0; white-space: nowrap; font-size: 26px; }
+.badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.badges img { display: block; height: 34px; }
+
+/* The scene, 700 x 640: scene.js fills the chat; the result on the right is each page's own. */
+.scene { position: absolute; left: 536px; top: 0; width: 700px; height: 640px; }
+.bubble { position: absolute; padding: 14px 22px; border-radius: 12px; background: #fff; color: #161616; font-size: 30px; line-height: 1.3; white-space: nowrap; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35); }
+.bubble::before { content: ""; position: absolute; left: -7px; top: 20px; width: 18px; height: 18px; border-radius: 3px; background: inherit; transform: rotate(45deg); }
+.bubble.me { background: #95ec69; }
+.bubble.me::before { left: auto; right: -7px; }
+.unread { position: absolute; left: 214px; top: 44px; padding: 4px 22px; border-radius: 40px; background: #fa5151; font-size: 40px; font-weight: 700; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); }
+.arrow { position: absolute; left: 338px; top: 308px; width: 76px; height: 84px; fill: #38db73; }
+
+/* A summary, sent back to the group. */
+.bubble.summary { left: 432px; top: 230px; padding: 20px 28px; border-radius: 16px; font-size: 31px; line-height: 1.6; font-weight: 600; box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45); }
+.bubble.summary::before { top: 30px; }
+
+/* An exported chat: a text file. 【用户】 and 【对方】 are the marks a real export uses. */
+.file { position: absolute; left: 428px; top: 268px; width: 292px; border-radius: 14px; overflow: hidden; background: #fff; color: #222; box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45); }
+.file b { display: block; padding: 12px 20px; background: #07c160; color: #fff; font-size: 34px; }
+.file p { margin: 0; padding: 14px 14px 18px; font-size: 27px; line-height: 1.75; white-space: nowrap; }
+.file i { font-style: normal; color: #777; }
+.file i.me { color: #07a050; }
