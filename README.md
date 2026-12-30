@@ -136,8 +136,8 @@ practice.
 
 ### §8 — License
 
-8.1 `wechat-to-ai` is released under the **wechat-to-ai License, Version 1.1**
-(`LicenseRef-wechat-to-ai-1.1`) — see [`LICENSE`](LICENSE) —
+8.1 `wechat-to-ai` is released under the **Local Use License, Version 1.1**
+(`LicenseRef-Local-Use-1.1`) — see [`LICENSE`](LICENSE) —
 © 2026 [chengmarc](https://github.com/chengmarc).
 
 8.2 The licence permits **local use** of the Software and redistribution of the

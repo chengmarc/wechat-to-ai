@@ -1,16 +1,18 @@
-                          WECHAT-TO-AI LICENSE
+                            LOCAL USE LICENSE
                               Version 1.1
 
-               SPDX-Identifier: LicenseRef-wechat-to-ai-1.1
-              Copyright (c) 2026 Zhongmang (Marc) Cheng
+                SPDX-Identifier: LicenseRef-Local-Use-1.1
+                     Copyright (c) 2026 chengmarc
                     All rights not granted are reserved.
+
+Formerly the wechat-to-ai License, Version 1.1. The terms are unchanged.
 
 NOTICE: This License permits local use of the Software and redistribution of
 the unmodified Software only. It is NOT an open-source or "source-available"
 licence; it grants no right to the Software's source code, and must not be
 described, redistributed, or catalogued as "MIT", as open source, or as
 source-available. Where a machine-readable license identifier is required, use
-"LicenseRef-wechat-to-ai-1.1" or "SEE LICENSE IN LICENSE".
+"LicenseRef-Local-Use-1.1" or "SEE LICENSE IN LICENSE".
 
 --------------------------------------------------------------------------
 1. DEFINITIONS
@@ -23,7 +25,8 @@ source-available. Where a machine-readable license identifier is required, use
      Source Archive (Section 1.6) is published in the repository but is not
      part of the Software and is not distributed with it.
 
-1.2  "Licensor" means Zhongmang (Marc) Cheng, the copyright holder.
+1.2  "Licensor" means chengmarc (https://github.com/chengmarc), the copyright
+     holder.
 
 1.3  "You" means the individual or legal entity exercising any right
      granted by this License.
