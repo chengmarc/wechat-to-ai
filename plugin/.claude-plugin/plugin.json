@@ -1,7 +1,7 @@
 {
   "name": "wechat-to-ai",
   "displayName": "微信.skill",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "让 Claude 在本地读懂你的微信：查询、导出微信 4.1+ 聊天记录为 AI 可读文本，全程本地运行。",
   "author": { "name": "chengmarc", "url": "https://github.com/chengmarc" },
   "homepage": "https://github.com/chengmarc/wechat-to-ai",
